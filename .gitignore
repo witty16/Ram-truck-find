@@ -1,5 +1,7 @@
-# Output files
-*.csv
+# Output files (results and logs)
+ram1500_*.csv
+ram_1500_results.csv
+truck_finder_*.log
 
 # Python
 __pycache__/
